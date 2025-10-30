@@ -1,0 +1,13 @@
+server:
+  port: 8080
+spring:
+  application:
+    name: IUH-Pharmacity-Chatbot-AI
+  ai:
+    openai:
+      api-key: AIzaSyBz23hMSqXdIi7uw9NGlETOXX8DbN3PL1I
+      chat:
+        base-url: https://generativelanguage.googleapis.com
+        completions-path: /v1beta/openai/chat/completions
+        options:
+          model: gemini-2.5-flash
