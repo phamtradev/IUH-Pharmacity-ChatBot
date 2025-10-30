@@ -1,6 +1,11 @@
-HELP.md
+### Environment Variables ###
+
+.env.local
+.env.*.local
+
+### Spring Boot ###
 target/
-.mvn/wrapper/maven-wrapper.jar
+!.mvn/wrapper/maven-wrapper.jar
 !**/src/main/**/target/
 !**/src/test/**/target/
 
@@ -31,3 +36,11 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### Mac OS ###
+.DS_Store
+
+### Application Properties with sensitive data ###
+application-local.yml
+application-prod.yml
+*-secret.yml
